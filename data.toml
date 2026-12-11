@@ -143,6 +143,15 @@ vdom = false
 rendering = "canvas"
 
 [[frontend]]
+homepage = "https://xuckless.github.io/parallax/"
+name = "Parallax"
+crates-io = "parallax"
+repo = "https://github.com/xuckless/parallax"
+ssr = false
+vdom = false
+rendering = "canvas"
+
+[[frontend]]
 name = "frender"
 crates-io = "frender"
 homepage = "https://frender-rs.github.io/frender/"
